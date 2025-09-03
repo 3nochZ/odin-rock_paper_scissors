@@ -1,0 +1,30 @@
+ button {
+    background-color: aqua;
+    border: dashed 3px gray;
+    width: 10vh;
+    border-radius: 10px;
+
+}
+
+div {
+    /* border: solid; */
+}
+
+div > h3 {
+    justify-self: center;
+}
+
+body {
+    /* border: solid; */
+    height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+h3 {
+    color: grey;
+}
+
+
